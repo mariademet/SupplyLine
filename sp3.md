@@ -54,20 +54,16 @@ Esta é a etapa final do MVP, que fecha o ciclo iniciado na Sprint 1 (visualiza�
 |-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|
 | 01              | US1 – Mapa com locais das fiscalizações; US2 – Indicadores básicos; US3 – Filtros por município e tipo; US4 – Tooltip com detalhes; US5 – Tema claro/escuro | Concluído     |
 | 02              | US6 – Rotas históricas x otimizadas; US7 – Distribuição de carga de trabalho simulada; US8 – Simulação de cenário (nº de equipes); US9 – Bookmarks; US10 – Transição animada | Concluído     |
-| 03 *(este MVP)* | US11 – Comparativo real x otimizado; US12 – Indicadores completos; US13 – Exportação de relatórios; US14 – Simulação avançada; US15 – Resumo automático; US16 – Modo apresentação; US17 – Alertas visuais; US18 – Snapshot | Em andamento  |
+| 03 *(este MVP)* | US11 – Comparativo real x otimizado; US12 – Indicadores completos; US14 – Simulação avançada; US16 – Modo apresentação; | Concluído  |
 
 ---
 
 ## 📊 Critérios de Aceitação
 - O sistema deve exibir os indicadores do cenário real e do cenário otimizado lado a lado, com a diferença percentual/absoluta destacada (US11)
 - O dashboard deve apresentar o conjunto completo de indicadores de desempenho definidos para a operação, não apenas os básicos da Sprint 1 (US12)
-- O usuário deve conseguir exportar um relatório (mapas, indicadores e comparativos) em um formato compartilhável (ex.: PDF) (US13)
 - O sistema deve permitir configurar restrições de equipe e prioridade de município na simulação de cenários, refletindo o resultado atualizado (US14)
-- O sistema deve gerar automaticamente um resumo em texto com os principais insights do período selecionado (US15)
 - O usuário deve conseguir alternar o dashboard para modo de apresentação em tela cheia, ocultando elementos de navegação (US16)
 - O sistema deve destacar visualmente (cor/ícone) qualquer indicador que esteja fora da faixa esperada, definida previamente (US17)
-- O usuário deve conseguir gerar e baixar/compartilhar um snapshot em imagem do dashboard com um único clique (US18)
-- Métricas coletadas: nº de relatórios exportados, nº de snapshots gerados, frequência de uso do modo apresentação, nº de alertas disparados
 
 ---
 
