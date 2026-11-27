@@ -67,21 +67,6 @@ Esta é a etapa final do MVP, que fecha o ciclo iniciado na Sprint 1 (visualiza�
 
 ---
 
-## 📈 Métricas de Validação
-- Número de usuários que testaram o MVP  
-- Feedback qualitativo (positivo/negativo)  
-- Indicadores de negócio (exemplo: % de adesão, redução de custo, etc.)  
-
----
-
-## 🚀 Próximos Passos
-- Melhorias planejadas após feedback  
-- Ajustes de usabilidade  
-- Expansão de funcionalidades para próximo incremento  
-
----
 
 ## 📂 Anexos / Evidências
-- Prints de tela  
-- Fluxos ou protótipos  
-- Vídeo (MVP)
+- - [PowerBI](https://app.powerbi.com/view?r=eyJrIjoiZDFjZDhlZjMtNmQzZS00NjhlLTk5YTctZGNiODgwOTdjNGViIiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9)
